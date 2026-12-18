@@ -1,0 +1,132 @@
+IP: 192.168.1.10
+Failed logins: 3
+Enrichment: {'ip': '192.168.1.10', 'category': 'internal', 'location': 'internal'}
+Decision: medium_risk
+Action: ESCALATE IP 192.168.1.10 for investigation
+----------------------------------------
+IP: 172.16.0.9
+Failed logins: 4
+Enrichment: {'ip': '172.16.0.9', 'category': 'known_bad', 'location': 'external'}
+Decision: high_risk
+Action: BLOCK IP 172.16.0.9 and ALERT SOC
+----------------------------------------
+IP: 192.168.1.10
+Failed logins: 3
+Enrichment: {'ip': '192.168.1.10', 'category': 'internal', 'location': 'internal'}
+Decision: medium_risk
+Action: ESCALATE IP 192.168.1.10 for investigation
+----------------------------------------
+IP: 172.16.0.9
+Failed logins: 4
+Enrichment: {'ip': '172.16.0.9', 'category': 'known_bad', 'location': 'external'}
+Decision: high_risk
+Action: BLOCK IP 172.16.0.9 and ALERT SOC
+----------------------------------------
+IP: 192.168.1.10
+Failed logins: 3
+Enrichment: {'ip': '192.168.1.10', 'category': 'internal', 'location': 'internal'}
+Decision: medium risk
+Action: ESCALATE IP 192.168.1.10 for investigation
+----------------------------------------
+IP: 172.16.0.9
+Failed logins: 4
+Enrichment: {'ip': '172.16.0.9', 'category': 'known_bad', 'location': 'external'}
+Decision: high risk
+Action: BLOCK IP 172.16.0.9 AND ALERT SOC
+----------------------------------------
+IP: 192.168.1.10
+Failed logins: 3
+Enrichment: {'ip': '192.168.1.10', 'category': 'internal', 'location': 'internal'}
+Decision: medium risk
+Action: ESCALATE IP 192.168.1.10 for investigation
+----------------------------------------
+IP: 172.16.0.9
+Failed logins: 4
+Enrichment: {'ip': '172.16.0.9', 'category': 'known_bad', 'location': 'external'}
+Decision: high risk
+Action: BLOCK IP 172.16.0.9 AND ALERT SOC
+----------------------------------------
+IP: 192.168.1.10
+Failed logins: 3
+Enrichment: {'ip': '192.168.1.10', 'category': 'internal', 'location': 'internal'}
+Decision: medium risk
+Action: ESCALATE IP 192.168.1.10 for investigation
+----------------------------------------
+IP: 172.16.0.9
+Failed logins: 4
+Enrichment: {'ip': '172.16.0.9', 'category': 'known_bad', 'location': 'external'}
+Decision: high risk
+Action: BLOCK IP 172.16.0.9 AND ALERT SOC
+----------------------------------------
+IP: 192.168.1.10
+Failed logins: 3
+Enrichment: {'ip': '192.168.1.10', 'category': 'internal', 'location': 'internal'}
+Decision: medium risk
+Action: ESCALATE IP 192.168.1.10 for investigation
+----------------------------------------
+IP: 172.16.0.9
+Failed logins: 4
+Enrichment: {'ip': '172.16.0.9', 'category': 'known_bad', 'location': 'external'}
+Decision: high risk
+Action: BLOCK IP 172.16.0.9 AND ALERT SOC
+----------------------------------------
+IP: 192.168.1.10
+Failed logins: 3
+Enrichment: {'ip': '192.168.1.10', 'category': 'internal', 'location': 'internal'}
+Decision: medium risk
+Action: ESCALATE IP 192.168.1.10 for investigation
+----------------------------------------
+IP: 172.16.0.9
+Failed logins: 4
+Enrichment: {'ip': '172.16.0.9', 'category': 'known_bad', 'location': 'external'}
+Decision: high risk
+Action: BLOCK IP 172.16.0.9 AND ALERT SOC
+----------------------------------------
+IP: 192.168.1.10
+Failed logins: 3
+Enrichment: {'ip': '192.168.1.10', 'category': 'internal', 'location': 'internal'}
+Decision: medium risk
+Action: ESCALATE IP 192.168.1.10 for investigation
+----------------------------------------
+IP: 172.16.0.9
+Failed logins: 4
+Enrichment: {'ip': '172.16.0.9', 'category': 'known_bad', 'location': 'external'}
+Decision: high risk
+Action: BLOCK IP 172.16.0.9 AND ALERT SOC
+----------------------------------------
+IP: 192.168.1.10
+Failed logins: 3
+Enrichment: {'ip': '192.168.1.10', 'category': 'internal', 'location': 'internal'}
+Decision: medium risk
+Action: ESCALATE IP 192.168.1.10 for investigation
+----------------------------------------
+IP: 172.16.0.9
+Failed logins: 4
+Enrichment: {'ip': '172.16.0.9', 'category': 'known_bad', 'location': 'external'}
+Decision: high risk
+Action: BLOCK IP 172.16.0.9 AND ALERT SOC
+----------------------------------------
+IP: 192.168.1.10
+Failed logins: 3
+Enrichment: {'ip': '192.168.1.10', 'category': 'internal', 'location': 'internal'}
+Decision: medium risk
+Action: ESCALATE IP 192.168.1.10 for investigation
+----------------------------------------
+IP: 172.16.0.9
+Failed logins: 4
+Enrichment: {'ip': '172.16.0.9', 'category': 'known_bad', 'location': 'external'}
+Decision: high risk
+Action: BLOCK IP 172.16.0.9 AND ALERT SOC
+----------------------------------------
+IP: 192.168.1.10
+Failed logins: 3
+Enrichment: {'ip': '192.168.1.10', 'category': 'internal', 'location': 'internal'}
+Decision: medium risk
+Action: ESCALATE IP 192.168.1.10 for investigation
+----------------------------------------
+IP: 172.16.0.9
+Failed logins: 4
+Enrichment: {'ip': '172.16.0.9', 'category': 'known_bad', 'location': 'external'}
+Decision: high risk
+Action: BLOCK IP 172.16.0.9 AND ALERT SOC
+----------------------------------------

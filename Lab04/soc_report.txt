@@ -1,0 +1,5 @@
+SOC REPORT
+EncodedCommand alert: 1
+Suspicious process: 1
+Persistence indicator: 1
+Risk level: HIGH RISK
